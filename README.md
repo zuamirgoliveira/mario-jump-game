@@ -200,6 +200,6 @@ https://img.shields.io/badge/status-em%2520desenvolvimento-yellow
 https://img.shields.io/github/issues/seu-usuario/super-mario-jump
 https://img.shields.io/github/stars/seu-usuario/super-mario-jump
 
-Feito com ❤️ e muitos cafés ☕
+Feito com ❤️ e muitos cafés ☕ /
 
 ⬆ Voltar ao topo
